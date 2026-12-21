@@ -2,7 +2,7 @@ Gem::Specification.new do |s|
   s.name              = 'routific'
   s.version           = '1.7.4'
   s.date              = '2019-11-26'
-  s.add_runtime_dependency('rest-client', '~> 2.0.1')
+  s.add_runtime_dependency('rest-client', '>= 2.0.1', '< 3')
   s.add_runtime_dependency('json', '>= 2.3')
   s.add_development_dependency('rspec', '~> 3.0')
   s.add_development_dependency('faker', '>= 1.6.2')
