@@ -6,7 +6,7 @@ Gem::Specification.new do |s|
   s.add_runtime_dependency('json', '>= 2.3')
   s.add_development_dependency('rspec', '~> 3.0')
   s.add_development_dependency('faker', '>= 1.6.2')
-  s.add_development_dependency('dotenv', '~> 0.11')
+  s.add_development_dependency('dotenv', '~> 3.0')
   s.summary           = 'routific API'
   s.description       = 'Gem to use Routific API'
   s.email             = 'support@routific.com'
